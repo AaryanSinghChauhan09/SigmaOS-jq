@@ -1,17 +1,17 @@
 [component]
-name = "jq"
+name = "SigmaOS-jq"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS jq component"
-upstream = []
+description = "jq-compatible JSON processor subset — zero-dep parser, path queries, pipes"
+upstream = ["jq (stedolan/jq) — language inspiration; clean-room subset"]
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-jq", "json_query_subset"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "24 tests (11 unit + 13 CLI integration); byte-identical output vs upstream jq on sampled queries; clippy -D warnings clean"
+next_milestone = "Builtins (length/keys/map/select), arithmetic operators, --arg variables"
