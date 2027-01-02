@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-jq — JSON processor CLI (jq subset).
 
 use std::io::Read;
