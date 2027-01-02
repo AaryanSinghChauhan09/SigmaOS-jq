@@ -1,6 +1,7 @@
 ## SigmaOS-jq
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-jq — Development Plan
 - [jq_Wiki](jq_Wiki.md) — SigmaOS-jq Component Wiki
 
 ## Fleet
