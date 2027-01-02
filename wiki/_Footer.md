@@ -1,0 +1,1 @@
+**SigmaOS-jq** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-jq) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-jq/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
